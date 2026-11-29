@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" fill="none">
+  <defs>
+    <filter id="shieldShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#111827" flood-opacity="0.1"/>
+    </filter>
+    <linearGradient id="goldTrim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#DFC180"/>
+      <stop offset="100%" stop-color="#C5A059"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="160" height="160" fill="#FFFFFF"/>
+
+  <g filter="url(#shieldShadow)">
+    <circle cx="80" cy="80" r="62" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+  </g>
+
+  <path d="M80 30L118 45V78C118 103 101 122 80 130C59 122 42 103 42 78V45L80 30Z" fill="#F8FAFC" stroke="url(#goldTrim)" stroke-width="3"/>
+  <path d="M80 42L107 53V77C107 95 95 110 80 117C65 110 53 95 53 77V53L80 42Z" fill="#1E1B4B"/>
+  <path d="M70 80L77 87L92 71" stroke="#C5A059" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

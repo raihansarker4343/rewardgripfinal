@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 520" fill="none">
+  <defs>
+    <filter id="phoneShadow" x="-20%" y="-10%" width="140%" height="130%">
+      <feDropShadow dx="0" dy="22" stdDeviation="20" flood-color="#111827" flood-opacity="0.12"/>
+    </filter>
+    <filter id="cardDrop" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#111827" flood-opacity="0.06"/>
+    </filter>
+    <linearGradient id="indigoWallet" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2E296E"/>
+      <stop offset="100%" stop-color="#1E1B4B"/>
+    </linearGradient>
+    <linearGradient id="goldAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#DFC180"/>
+      <stop offset="100%" stop-color="#C5A059"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="320" height="520" fill="#FFFFFF"/>
+
+  <!-- Subtle Studio Floor Shadow -->
+  <ellipse cx="160" cy="488" rx="92" ry="12" fill="#111827" fill-opacity="0.07"/>
+
+  <!-- Sleek Silver-Slate Phone Bezel -->
+  <g filter="url(#phoneShadow)">
+    <rect x="38" y="22" width="244" height="456" rx="42" fill="#111827"/>
+    <rect x="44" y="28" width="232" height="444" rx="36" fill="#FFFFFF"/>
+  </g>
+
+  <!-- Dynamic Notch -->
+  <rect x="122" y="40" width="76" height="12" rx="6" fill="#E5E7EB"/>
+
+  <!-- Top App Bar Inside Phone -->
+  <circle cx="72" cy="78" r="11" fill="#1E1B4B"/>
+  <circle cx="72" cy="78" r="5" fill="#FFFFFF"/>
+  <rect x="92" y="73" width="66" height="10" rx="5" fill="#111827" fill-opacity="0.14"/>
+  <rect x="206" y="68" width="48" height="20" rx="10" fill="#F8FAFC" stroke="#E5E7EB" stroke-width="1"/>
+
+  <!-- Deep Indigo Balance Card -->
+  <rect x="60" y="104" width="200" height="92" rx="20" fill="url(#indigoWallet)"/>
+  <rect x="78" y="122" width="64" height="7" rx="3.5" fill="#C5A059"/>
+  <text x="78" y="156" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="800">$24.80</text>
+  <rect x="78" y="170" width="164" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.18"/>
+  <rect x="78" y="170" width="118" height="6" rx="3" fill="url(#goldAccent)"/>
+
+  <!-- Survey Card 1 -->
+  <g filter="url(#cardDrop)">
+    <rect x="60" y="214" width="200" height="82" rx="16" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.2"/>
+    <text x="76" y="244" fill="#111827" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="800">$3.29</text>
+    <rect x="196" y="228" width="48" height="20" rx="10" fill="#F8FAFC" stroke="#C5A059" stroke-opacity="0.5"/>
+    <rect x="76" y="256" width="38" height="3" rx="1.5" fill="#C5A059"/>
+    <rect x="76" y="270" width="108" height="8" rx="4" fill="#F8FAFC" stroke="#E5E7EB" stroke-width="1"/>
+  </g>
+
+  <!-- Survey Card 2 -->
+  <g filter="url(#cardDrop)">
+    <rect x="60" y="310" width="200" height="82" rx="16" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.2"/>
+    <text x="76" y="340" fill="#111827" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="800">$1.85</text>
+    <rect x="196" y="324" width="48" height="20" rx="10" fill="#F8FAFC" stroke="#E5E7EB"/>
+    <rect x="76" y="352" width="38" height="3" rx="1.5" fill="#C5A059"/>
+    <rect x="76" y="366" width="92" height="8" rx="4" fill="#F8FAFC" stroke="#E5E7EB" stroke-width="1"/>
+  </g>
+
+  <!-- Bottom Tab Indicator -->
+  <rect x="60" y="410" width="200" height="44" rx="14" fill="#1E1B4B"/>
+  <circle cx="96" cy="432" r="5" fill="#C5A059"/>
+  <circle cx="138" cy="432" r="5" fill="#FFFFFF" fill-opacity="0.45"/>
+  <circle cx="182" cy="432" r="5" fill="#FFFFFF" fill-opacity="0.45"/>
+  <circle cx="224" cy="432" r="5" fill="#FFFFFF" fill-opacity="0.45"/>
+</svg>
